@@ -1,1 +1,1 @@
-Welcome to the qt_wayland_globalshortcut_via_portal wiki!
+- https://flatpak.github.io/xdg-desktop-portal/docs/doc-org.freedesktop.portal.GlobalShortcuts.html
